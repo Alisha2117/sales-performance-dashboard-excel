@@ -1,5 +1,9 @@
 # 📊 Sales Performance Dashboard (Excel)
 
+## Explore the data
+
+Download [report.html](report.html) and open it in a browser. Filter by category to compare regional margins. [Regional_Performance.xlsx](Regional_Performance.xlsx) includes separate charts for regions, categories and subcategories. To regenerate that workbook, run `python -m pip install pandas xlsxwriter` followed by `python build_dashboard.py` from this folder. This replaces the generated file and leaves the original dashboard intact.
+
 ## Overview
 
 This project analyzes retail sales data using Microsoft Excel. The dashboard provides insights into sales performance, profit trends, customer segments, and regional performance.
